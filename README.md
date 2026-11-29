@@ -6,13 +6,13 @@ Test cases and bug reports from manual testing of a real e-commerce website.
 
 I'm a junior QA tester with a background in quality control. I completed the QA Basics course at SoftUni and now I'm looking for a Junior QA or QA Intern position. 
 
-## Skills:
+## Skills
 
--Manual testing,
--Exploratory testing,
--Test cases (Qase),
--Bug tracking (Jira)
--Bug reporting (Jira).
+- Manual testing,
+- Exploratory testing,
+- Test cases (Qase),
+- Bug tracking (Jira)
+- Bug reporting (Jira).
 
 ## Reports
 
