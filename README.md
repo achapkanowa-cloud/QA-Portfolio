@@ -8,11 +8,11 @@ I'm a junior QA tester with a background in quality control. I completed the QA 
 
 ## Skills
 
-- Manual testing,
-- Exploratory testing,
-- Test cases (Qase),
+- Manual testing
+- Exploratory testing
+- Test cases (Qase)
 - Bug tracking (Jira)
-- Bug reporting (Jira).
+- Bug reporting (Jira)
 
 ## Reports
 
