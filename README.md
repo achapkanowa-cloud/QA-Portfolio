@@ -16,7 +16,8 @@ I'm a junior QA tester with a background in quality control. I completed the QA 
 
 ## Reports
 
-[Test case 01](test-case-01.md) [Bug report 01](bug-report-01.md) 
+- [Test case 01](test-case-01.md)
+- [Bug report 01](bug-report-01.md) 
 
 ## Currently learning 
 - AI-First QA Engineer at SoftUni (starting January 2027).
